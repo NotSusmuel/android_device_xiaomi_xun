@@ -26,5 +26,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 15 AQ3A.240829.003 OS2.0.206.0.VMUMIXM release-keys" \
     BuildFingerprint=Redmi/xun_global/xun:15/AQ3A.240829.003/OS2.0.206.0.VMUMIXM:user/release-keys
 
+# Vanilla build (no Google/GMS)
+WITH_GMS := false
+
 # Time
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true

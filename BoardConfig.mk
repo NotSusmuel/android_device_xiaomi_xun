@@ -149,6 +149,7 @@ endif
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
 TARGET_BOARD_PLATFORM := bengal
+TARGET_BOARD_SUFFIX := _515
 TARGET_ENFORCES_QSSI := true
 
 # Properties
@@ -172,8 +173,9 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 
 # Sepolicy
 TARGET_XIAOMI_SEPOLICY_DIR := bengal_515
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 include device/qcom/sepolicy_vndr/SEPolicy.mk
-include hardware/xiaomi/sepolicy/qti/SEPolicy.mk
+include hardware/xiaomi/sepolicy/SEPolicy.mk
 
 # Verified Boot
 BOARD_AVB_ENABLE := true

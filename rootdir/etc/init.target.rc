@@ -59,6 +59,7 @@ on init
 
 on early-fs
     start vold
+    start vendor.boot-qti
 
 on fs
     start hwservicemanager

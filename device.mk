@@ -136,9 +136,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.touchscreen.multitouch.jazzhand.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.touchscreen.multitouch.jazzhand.xml
 
-# Dolby
-PRODUCT_PACKAGES += \
-    DolbyAtmos
+# Dolby (omitted — no DolbyAtmos app module in tree)
+# PRODUCT_PACKAGES += DolbyAtmos
 
 # DRM
 PRODUCT_PACKAGES += \

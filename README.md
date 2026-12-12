@@ -20,3 +20,6 @@
 ## Device Picture
 
 ![Xiaomi Redmi Pad SE](https://i02.appmifile.com/699_operator_sg/05/09/2023/0b581a06715510c656552d79ca19d62a.png?f=webp)
+
+---
+<sub>Ported and debugged with AI assistance.</sub>
