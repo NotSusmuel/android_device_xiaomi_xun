@@ -51,6 +51,9 @@ on early-init
 
     write /proc/sys/kernel/firmware_config/force_sysfs_fallback 1
 
+on init && property:ro.bootmode=charger
+    wait_for_prop vendor.all.modules.ready 1
+
 on post-fs
     wait_for_prop vendor.all.modules.ready 1
 

@@ -57,6 +57,9 @@ on init
     start vendor.qseecomd
     start keymaster-4-0
 
+on init && property:ro.bootmode=charger
+    setprop vendor.usb.controller 4e00000.dwc3
+
 on early-fs
     start vold
     start vendor.boot-qti
